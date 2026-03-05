@@ -1,0 +1,29 @@
+body {
+  margin:0;
+  padding:0;
+}
+nav{
+  background-color:black;
+  height:50px;
+  display: flex;
+  justify-content: space-between;
+  /*background: linear-gradient(gray, black) no-repeat;*/
+  /*background-image: url("https://laxmedellin.com/uploads/newsarticle/81b80ded59724aa69d9a7c94da416981/bruno.jpg");*/
+}
+nav a{
+  color:tan;
+  text-decoration: none;
+  margin: auto;
+}
+nav a:hover{
+  color:khaki;
+}
+a:visited{
+  color:yellowgreen;
+}
+a:active{
+  color:peru;
+}
+.galeria{
+  width:200px;
+}
